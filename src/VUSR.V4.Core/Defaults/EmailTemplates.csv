@@ -1,0 +1,293 @@
+﻿"EmailSubject","EmailBody","EmailHelp"
+"Student Term Progress Report","Student Term Progress Report: [studentFirstname] [studentSurname]<br><br>
+
+Dear [employerFirstname],<br><br>
+
+I am writing to provide you with an update on the progress of your apprentice, [studentFirstname] [studentSurname], currently enrolled in the UEE30820 - Certificate III in Electrotechnology Electrician program.<br><br>
+
+I am pleased to inform you that [studentFirstname] [studentSurname] has consistently demonstrated commendable attributes throughout the reporting period:<br><br>
+
+- Attendance and Punctuality: [studentFirstname] [studentSurname] has shown [AttPun] attendance and punctuality.<br>
+- Classroom Engagement: They have exhibited [ClassRoomEngagement] engagement during classroom sessions.<br>
+- Course Progress: [studentFirstname] [studentSurname] is currently [CourseProg] in their course.<br><br>
+
+Since the last report ([LastStudentReportDate]), the following specifics have been noted:<br>
+- Absences: [AbsentLog] day(s)<br>
+- Late Arrivals: [LateLog] day(s)<br>
+- Early Departures: [EarlyLog] day(s)<br><br>
+
+Should you require any further information regarding [studentFirstname] [studentSurname]'s progress or wish to arrange a discussion about their apprenticeship, please do not hesitate to contact [TeacherName] at [TeacherEmail].<br><br>
+
+Thank you for your continued support and investment in the development of [studentFirstname] [studentSurname].<br><br>
+<br><br>For any further correspondence in regards to student [studentFirstname] [studentSurname] and/or if you wish to make an appointment to discuss your apprentice, please contact teacher [TeacherName] on [TeacherEmail].","The Student Term Progress Report sends an email to the employer & Student on students: Attendance/Punctuality, Classroom Engagement, Course Progression. It sends out a log of absent/lateness/early departure. Logs reset per report sent."
+"2 Week Intention Letter","Hello [employerFirstname],<br><br>
+
+I'm reaching out to provide an update on your student, [studentFirstname] [studentSurname], currently enrolled in the UEE30820 - Certificate III in Electrotechnology Electrician program.<br><br>
+
+Regrettably, [studentFirstname] [studentSurname] has been absent from class for the past two weeks. We are concerned about their well-being and academic progress and are reaching out to understand their intentions moving forward.<br><br>
+
+If there are any circumstances or challenges affecting [studentFirstname] [studentSurname]'s attendance that we should be aware of, please feel free to share them with us in confidence.<br><br>
+
+Should you wish to discuss this matter further or explore potential solutions, please don't hesitate to contact me at [TeacherEmail]. Your input and collaboration are highly valued as we work together to support [studentFirstname] [studentSurname]'s success.<br><br>
+
+Thank you for your attention to this matter.<br><br>
+Notes(If Applicable):
+[Notes]
+<br><br>
+For any further correspondence regarding student [studentFirstname] [studentSurname]  
+and/or if you wish to make an appointment to discuss your apprentice, 
+please contact teacher [TeacherName] on [TeacherEmail].","The 2 weeks intention letter, is used when a student has been absent for 2 weeks consecutively without notice. This is sent to the Employer and Student."
+"4 Week Intention Letter","Hello [employerFirstname],<br><br>
+
+I am writing to provide an update on your student, [studentFirstname] [studentSurname], currently enrolled in the UEE30820 - Certificate III in Electrotechnology Electrician program.<br><br>
+
+It is with regret that I must inform you that [studentFirstname] [studentSurname] has been absent from class for the past 4 weeks.<br><br>
+
+Despite our previous attempts to reach out and solicit a response, we have not received any communication from [studentFirstname] [studentSurname] regarding their intentions moving forward. As a result, we are compelled to proceed with a course withdrawal.<br><br>
+
+However, we remain open to hearing from [studentFirstname] [studentSurname] within the next 24 hours if they wish to avoid this course withdrawal. Please encourage them to contact us immediately.<br><br>
+
+If there are any extenuating circumstances or if [studentFirstname] [studentSurname] wishes to discuss their situation further, we are available to assist.<br><br>
+
+Notes (If Applicable):<br>
+[Notes]<br><br>
+
+For any further correspondence regarding [studentFirstname] [studentSurname] or if you wish to schedule an appointment to discuss your apprentice, please do not hesitate to contact me, [TeacherName], at [TeacherEmail].<br><br>
+
+Thank you for your attention to this matter.<br><br>
+
+
+","The 4 weeks intention letter, follows on from the 2 week intention letter. It is used when a student has been absent for 4 weeks consecutively without notice and that a Course Withdraw will proceed. This is sent to the Employer and Student."
+"Course Withdraw Notice","Hi, [employerFirstname] from [employerBusinessName],<br><br>
+
+This is a report of your student [studentFirstname] [studentSurname], who is currently completing UEE30820 - Certificate III in Electrotechnology Electrician.<br><br>
+
+[studentFirstname] [studentSurname] has been absent for the last 4 weeks from class.<br><br>
+
+Following up from the previous email, and not hearing a response, we will now proceed with a course withdrawal.<br><br>
+
+We are emailing to seek [studentFirstname] [studentSurname]'s intentions.<br>
+Please contact us immediately within 24 hours if [studentFirstname] [studentSurname] does not wish to be course withdrawn.<br><br>
+
+For any further correspondence regarding student [studentFirstname] [studentSurname] and/or if you wish to make an appointment to discuss your apprentice, please contact teacher [TeacherName] on [TeacherEmail].<br><br>
+
+Thank you for your attention to this matter.<br><br>.
+
+Notes(If Applicable):
+[Notes]
+<br><br>
+For any further correspondence regarding student [studentFirstname] [studentSurname]  
+and/or if you wish to make an appointment to discuss your apprentice, 
+please contact teacher [TeacherName] on [TeacherEmail].","The Course Withdraw Notice is sent when a course withdraw is taking place. This is sent to the Employer and Student."
+"Student Behaviour Notice","Hi, [employerFirstname] from [employerBusinessName],<br><br>
+
+This is a behavior report of your student, [studentFirstname] [studentSurname], who is currently completing UEE30820 - Certificate III in Electrotechnology Electrician.<br><br>
+
+Please refer to the notes regarding [studentFirstname] [studentSurname]'s behavior.<br><br>
+
+If you have any questions or concerns, please don't hesitate to reach out.<br><br>
+Notes(If Applicable):
+[Notes]
+<br><br>
+For any further correspondence regarding student [studentFirstname] [studentSurname]  
+and/or if you wish to make an appointment to discuss your apprentice, 
+please contact teacher [TeacherName] on [TeacherEmail].","The Student Behaviour Notice is sent when a student has been misbehaved in class. This is to notify his employer. This is sent to the Employer and Student. "
+"Overdue Fees - Warning","Hi, [employerFirstname] from [employerBusinessName],<br><br>
+
+This is an overdue fees warning for your student, [studentFirstname] [studentSurname], who is currently completing UEE30820 - Certificate III in Electrotechnology Electrician.<br><br>
+
+Please make payments as soon as possible to avoid sanctions.<br><br>
+
+If you have any questions or need assistance regarding the payment process, please feel free to reach out.<br><br>
+Notes(If Applicable):
+[Notes]
+<br><br>
+For any further correspondence regarding student [studentFirstname] [studentSurname]  
+and/or if you wish to make an appointment to discuss your apprentice, 
+please contact teacher [TeacherName] on [TeacherEmail].","The Overdue Fees - Warning is used when a student has overdue fees but is at warning stage. Fees should be paid to avoid sanction. This is sent to the Employer and Student. "
+"Overdue Fees - Sanction","Hi, [employerFirstname] from [employerBusinessName],<br><br>
+
+This is a report of your student, [studentFirstname] [studentSurname], who is currently completing UEE30820 - Certificate III in Electrotechnology Electrician.<br><br>
+
+Please make payments as soon as possible and allow up to 24 hours for sanctions to be lifted.<br><br>
+
+If you have any questions or need further assistance, please don't hesitate to contact us.<br><br>
+Notes(If Applicable):
+[Notes]
+<br><br>
+For any further correspondence regarding student [studentFirstname] [studentSurname]  
+and/or if you wish to make an appointment to discuss your apprentice, 
+please contact teacher [TeacherName] on [TeacherEmail].","The Overdue Fees - Sanction is used when a student has overdue fees and is at Sanction stage. Fees should be paid to as soon as possible to remove the sanction. Course progression will be halted until the sanction has been lifted. "
+"Unit Withdraw Notice","Hi, [employerFirstname] from [employerBusinessName],<br><br>
+
+This is a report of your student, [studentFirstname] [studentSurname], who is currently completing UEE30820 - Certificate III in Electrotechnology Electrician.<br><br>
+
+[studentFirstname] [studentSurname] has had a unit withdrawal processed for the following unit: [UnitCode].<br><br>
+
+Please refer to the notes regarding why [studentFirstname] [studentSurname] has been withdrawn from this unit.<br><br>
+
+If you have any questions or require further clarification, please feel free to reach out.<br><br>
+Notes(If Applicable):
+[Notes]
+<br><br>
+For any further correspondence regarding student [studentFirstname] [studentSurname]  
+and/or if you wish to make an appointment to discuss your apprentice, 
+please contact teacher [TeacherName] on [TeacherEmail].","The Unit Withdraw Notice, is to notify student and employer that the student has been withdrawn from a unit. Refer to Notes for reasoning. This is sent to the Employer and Student."
+"Absent Notice","Hi, [employerFirstname] from [employerBusinessName]. <br><br>
+
+This is a report of your student, [studentFirstname] [studentSurname], who is currently completing UEE30820 - Certificate III in Electrotechnology Electrician. <br><br>
+
+[studentFirstname] [studentSurname] was absent from school on [ReportingDate]. <br><br>
+
+Should you require any further details or have any inquiries, please feel free to reach out. <br><br>
+Notes(If Applicable):
+[Notes]
+<br><br>
+For any further correspondence regarding student [studentFirstname] [studentSurname]  
+and/or if you wish to make an appointment to discuss your apprentice, 
+please contact teacher [TeacherName] on [TeacherEmail].","The Absent Notice is to notify employer of the students absence. This is sent to the Employer and Student."
+"Late Arrival Notice","Hi, [employerFirstname] from [employerBusinessName]. <br><br>
+
+This is a report of your student, [studentFirstname] [studentSurname], who is currently completing UEE30820 - Certificate III in Electrotechnology Electrician. <br><br>
+
+[studentFirstname] [studentSurname] arrived late to school on [ReportingDate] at [ReportingTime]. <br><br>
+
+Should you have any inquiries or require further details, please don't hesitate to contact us. <br><br>
+Notes(If Applicable):
+[Notes]
+<br><br>
+For any further correspondence regarding student [studentFirstname] [studentSurname]  
+and/or if you wish to make an appointment to discuss your apprentice, 
+please contact teacher [TeacherName] on [TeacherEmail].","The Late Arrival is to notify employer of the students late arrival to classwith time-stamp. This is sent to the Employer and Student."
+"Early Departure Notice","Hi, [employerFirstname] from [employerBusinessName]. <br><br>
+
+This is a report of your student, [studentFirstname] [studentSurname], who is currently completing UEE30820 - Certificate III in Electrotechnology Electrician. <br><br>
+
+[studentFirstname] [studentSurname] left school early on [ReportingDate] at [ReportingTime]. <br><br>
+
+If you require any further details or have any questions, please feel free to reach out. <br><br>                 
+Notes(If Applicable):
+[Notes]
+<br><br>
+For any further correspondance in regards to student [studentFirstname] [studentSurname]  
+and/or if you wish to make an appointment to discuss your apprentice, 
+please contact teacher [TeacherName] on [TeacherEmail].","The Early Departure is to notify employer of the students early departure from class with time-stamp. This is sent to the Employer and Student."
+"Exemplar Profiling Outstanding Alert","Hi, [employerFirstname] from [employerBusinessName]. <br><br>
+
+This is an alert concerning your apprentice, [studentFirstname] [studentSurname], who is currently completing UEE30820 - Certificate III in Electrotechnology Electrician.<br><br>
+
+<b>It has come to our attention that [studentFirstname] [studentSurname]'s profiling is incomplete and/or not reflective of their current progression in the course units.</b><br><br>
+To ensure [studentFirstname] [studentSurname] can proceed with their upcoming units without delay, it is imperative that their profiling is brought up to date.<br>
+
+
+Please note that failure to maintain accurate profiling could result in a contract extension, which may be subject to approval.
+
+<br><br>
+
+To facilitate the timely completion of the apprenticeship and the signing of the Completion Training Plan, kindly submit all outstanding profiling cards and have them verified at your earliest convenience.<br><br>
+
+
+For additional information, please refer to the guidelines provided by Energy Safe Victoria (ESV) via the following link: <br>
+https://www.esv.vic.gov.au/licensing/apprentices<br><br>
+Thank you for your prompt attention to this matter.<br><br>
+
+If you need further information or have any questions, please don't hesitate to contact us. <br><br>
+Notes(If Applicable):
+[Notes]
+<br><br>
+For any further correspondance in regards to student [studentFirstname] [studentSurname]  
+and/or if you wish to make an appointment to discuss your apprentice, 
+please contact teacher [TeacherName] on [TeacherEmail].<br><br>","This will alert the student and employer of outstanding profiling cards. It will also advise of possible consequences if it isnt completed and verified in time."
+"Student Unit Report","Hi, [employerFirstname] from [employerBusinessName]. <br><br>
+
+This is a report of your student, [studentFirstname] [studentSurname], who is currently completing UEE30820 - Certificate III in Electrotechnology Electrician. <br><br>
+
+This is a unit report for [studentFirstname] [studentSurname], who recently sat an assessment today, [Todaydate] for unit: [UnitCode] - [UnitTitle]. <br><br>
+
+Upon completion of this assessment, [studentFirstname] [studentSurname] is deemed as [Result]. <br><br>
+
+If you need further information or have any questions, please don't hesitate to contact us. <br><br>
+Notes(If Applicable):
+[Notes]
+<br><br>
+For any further correspondance in regards to student [studentFirstname] [studentSurname]  
+and/or if you wish to make an appointment to discuss your apprentice, 
+please contact teacher [TeacherName] on [TeacherEmail].","The Student Unit Report is used when a student has sat an assessment, and to notify employer of their result of that assessment. This is sent to the Employer and Student."
+"Sent Back to Work Notice","Hi, [employerFirstname] from [employerBusinessName]. <br><br>
+
+This is a report of your student, [studentFirstname] [studentSurname], who is currently completing UEE30820 - Certificate III in Electrotechnology Electrician. <br><br>
+
+[studentFirstname] [studentSurname] was sent back to work/home on [ReportingDate] at [ReportingTime]. <br><br>
+
+Please refer to the notes below for the reason. <br><br>
+
+If you require further information or have any questions, please feel free to reach out. <br><br>
+Notes(If Applicable):
+[Notes]
+<br><br>
+For any further correspondence regarding student [studentFirstname] [studentSurname]  
+and/or if you wish to make an appointment to discuss your apprentice, 
+please contact teacher [TeacherName] on [TeacherEmail].","The Sent Back To Work/Home is used when a student has been sent back to work, with Notes as the reasoning.This is sent to the Employer and Student."
+"Student Investigation","Student Investigation due to inconsistent class attendance and/or participation.
+
+This Student report is valid from [LastStudentReportDate] to [Todaydate]
+
+Student ID: [studentID] <br>
+Student Name: [studentFirstname] [studentSurname] <br><br>
+
+Absent: [AbsentLog] day(s) since the last report <br>
+Came to school late: [LateLog] day(s) since the last report <br>
+Left school early: [EarlyLog] day(s) since the last report <br><br>
+
+Action taken by department / teacher: <br>
+Have I Emailed the Student? [EmailedStudent] <br>
+Have I Rang the Student? [RangStudent] <br>
+Was any other form of contact made? [OtherContact] <br>
+
+(Teacher to add any attachments if applicable) 
+
+
+Comments/Notes:  
+[Notes] 
+<br><br>
+
+For any further correspondence regarding student [studentFirstname] [studentSurname]  
+Please contact teacher [TeacherName] on [TeacherEmail].","The Student Investigation is used when a student has been inconsistent with class attendance and/or Participation. The report is sent to App-Train for further investigation. "
+"Class Commencement Reminder","Hi, [employerFirstname] from [employerBusinessName]. <br><br>
+
+I trust this message finds you well. <br><br>
+
+This is just a friendly reminder of your student, [studentFirstname] [studentSurname], who is currently completing UEE30820 - Certificate III in Electrotechnology Electrician. <br><br>
+
+Classes will commence for [studentFirstname] [studentSurname] on [ReportingDate] for unit: [UnitCode] - [UnitTitle]. <br><br>
+
+If you have any questions or need further information, please feel free to reach out. <br><br>
+Notes(If Applicable):
+[Notes]
+<br><br>
+For any further correspondance in regards to student [studentFirstname] [studentSurname]  
+and/or if you wish to make an appointment to discuss your apprentice, 
+please contact teacher [TeacherName] on [TeacherEmail].","The Class Commencement Reminder is used to notify a student of class commencement.  This is sent to the Employer and Student."
+"Yearly Student Report","Yearly Student Report: [studentFirstname] [studentSurname]<br><br>
+
+Dear [employerFirstname],<br><br>
+
+I am writing to provide you with a yearly progress of your apprentice, [studentFirstname] [studentSurname], currently enrolled in the UEE30820 - Certificate III in Electrotechnology Electrician program.<br><br>
+
+I am pleased to inform you that [studentFirstname] [studentSurname] has consistently demonstrated commendable attributes throughout the reporting period:<br><br>
+
+- Attendance and Punctuality: [studentFirstname] [studentSurname] has shown [AttPun] attendance and punctuality.<br>
+- Classroom Engagement: They have exhibited [ClassRoomEngagement] engagement during classroom sessions.<br>
+- Course Progress: [studentFirstname] [studentSurname] is currently [CourseProg] in their course.<br><br>
+
+This year the following specifics have been noted:<br>
+- Absences: [YearlyAbsentLog] day(s)<br>
+- Late Arrivals: [YearlyLateLog] day(s)<br>
+- Early Departures: [YearlyEarlyLog] day(s)<br>
+-Total school days:: [TotalSchoolDays] day(s) - This doesnt take into account any holidays that fall into his attendance day <br><br>
+
+Should you require any further information regarding [studentFirstname] [studentSurname]'s progress or wish to arrange a discussion about their apprenticeship, please do not hesitate to contact [TeacherName] at [TeacherEmail].<br><br>
+
+Thank you for your continued support and investment in the development of [studentFirstname] [studentSurname] for for the year.<br><br>
+We wish you a wonderful Christmas break and a happy New Year.
+","The Yearly Student Report sends an email to the employer & Student on students: Attendance/Punctuality, Classroom Engagement, Course Progression. It sends out a log of absent/lateness/early departure for the entire year."

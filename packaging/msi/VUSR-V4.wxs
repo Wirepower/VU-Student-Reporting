@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Product Id="*" Name="VU Student Reporting V4" Language="1033" Version="4.0.0" Manufacturer="Frank Offer" UpgradeCode="{B00FAC34-754E-42D8-8535-5335843BEBFC}">
+    <Package InstallerVersion="500" Compressed="yes" InstallScope="perUser" Description="VU Student Reporting V4 4.0.0" Comments="Installs for the current user only (no administrator needed)"/>
+    <MajorUpgrade AllowSameVersionUpgrades="yes" DowngradeErrorMessage="A newer version of VU Student Reporting V4 is already installed."/>
+    <Media Id="1" Cabinet="vusr.cab" EmbedCab="yes"/>
+    <Property Id="ALLUSERS" Value="2"/>
+    <Property Id="MSIINSTALLPERUSER" Value="1"/>
+    <Property Id="ARPNOMODIFY" Value="1"/>
+    <Icon Id="AppIcon.ico" SourceFile="/workspace/app_builds/VUSR-V4/src/VUSR.V4.App/Assets/app-icon.ico"/>
+    <Property Id="ARPPRODUCTICON" Value="AppIcon.ico"/>
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <Directory Id="LocalAppDataFolder">
+        <Directory Id="ProgramsFolder" Name="Programs">
+          <Directory Id="INSTALLDIR" Name="VU Student Reporting V4">
+            <Component Id="MainExe" Guid="*" Win64="yes"><File Id="MainExeFile" Source="/tmp/tmp0iz6l754/VU-Student-Reporting-V4.exe" KeyPath="yes"/></Component>
+            <Component Id="UserGuide" Guid="*" Win64="yes"><File Id="GuidePdf" Source="/tmp/tmp0iz6l754/VU-Student-Reporting-V4-User-Guide.pdf" KeyPath="yes"/></Component>
+          </Directory>
+        </Directory>
+      </Directory>
+      <Directory Id="ProgramMenuFolder"/>
+      <Directory Id="DesktopFolder"/>
+    </Directory>
+    <DirectoryRef Id="ProgramMenuFolder">
+      <Component Id="StartMenuShortcut" Guid="*" Win64="yes">
+        <Shortcut Id="StartMenuV4" Name="VU Student Reporting V4" Description="Open VU Student Reporting V4" Target="[INSTALLDIR]VU-Student-Reporting-V4.exe" WorkingDirectory="INSTALLDIR" Icon="AppIcon.ico"/>
+        <RemoveFolder Id="RemoveStartMenu" On="uninstall"/>
+        <RegistryValue Root="HKCU" Key="Software\Frank Offer\VU Student Reporting V4" Name="StartMenuShortcut" Type="integer" Value="1" KeyPath="yes"/>
+      </Component>
+    </DirectoryRef>
+    <DirectoryRef Id="DesktopFolder">
+      <Component Id="DesktopShortcut" Guid="*" Win64="yes">
+        <Shortcut Id="DesktopV4" Name="VU Student Reporting V4" Description="Open VU Student Reporting V4" Target="[INSTALLDIR]VU-Student-Reporting-V4.exe" WorkingDirectory="INSTALLDIR" Icon="AppIcon.ico"/>
+        <RegistryValue Root="HKCU" Key="Software\Frank Offer\VU Student Reporting V4" Name="DesktopShortcut" Type="integer" Value="1" KeyPath="yes"/>
+      </Component>
+    </DirectoryRef>
+    <Feature Id="Main" Title="VU Student Reporting V4" Level="1">
+      <ComponentRef Id="MainExe"/>
+      <ComponentRef Id="UserGuide"/>
+      <ComponentRef Id="StartMenuShortcut"/>
+      <ComponentRef Id="DesktopShortcut"/>
+    </Feature>
+    <UIRef Id="V4UI"/>
+  </Product>
+</Wix>

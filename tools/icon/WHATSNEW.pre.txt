@@ -1,0 +1,120 @@
+VU Student Reporting V4 (Version 4.0.0)
+=======================================
+
+What's New in V4.0.0 (Standalone SQL Server Edition)
+----------------------------------------------------
+1. Standalone Upgrade to the Modern VU Student Reporting UI
+   - Built directly from Electrotechnology Hub's Student Reporting module as a standalone
+     Windows desktop application (single-file win-x64 executable — no Hub install or VU
+     sign-in screen required).
+   - Styled in VU blue and designed for 1024x768 at 150% DPI scaling.
+   - Includes the Student Unit Report column-alignment fix so Exp%, Demo%, and unit
+     checkboxes align cleanly across all monitor widths.
+
+2. Shared SQL Server Storage (ElectrotechnologyHUB)
+   - Connects directly to the ElectrotechnologyHUB SQL Server database (SrLists, SrItems,
+     SrFolders, SrFiles) so V4 and Electrotechnology Hub stay 100% in sync.
+   - Explicitly blocks V3.2's live ElectrotechnologyReports database so V3.2 is never touched.
+   - Defaults to DEVSQLCENTRAL.AD.VU.EDU.AU, port 1433, Windows Authentication, Encrypt,
+     Trust server certificate, and VU VPN support (optional SQL Login uses DPAPI encryption).
+   - Local connection settings are saved under %LOCALAPPDATA%\VUStudentReporting-V4\.
+
+3. Standalone Access Model (Hidden Unlock & Multi-Password Support)
+   - Normal Teacher Mode (default on startup): opens straight into the app with NO login
+     prompt, NO visible Login button, NO Settings button, and NO database import controls on
+     the main page. Unit checkboxes are read-only and Authority to Sit / Profiling
+     Correspondence controls are hidden.
+   - Hidden Unlock Trigger: press Ctrl+Shift+L or double-click the subtle v4.0.0 version
+     label in the bottom-right corner to open the password prompt.
+   - Multi-Password Support in ElectrotechnologyHUB: Full Admins can add, rename, change
+     passwords, set access level, or remove entries inside Settings > Passwords & Access
+     (stored as salted PBKDF2-SHA256 hashes, never plain text).
+   - Two Elevated Access Levels:
+     * Full Admin: unlocks Settings (SQL Connection, Passwords & Access, Database Imports,
+       Email Settings, Email Templates, Profiling Units, Thresholds, Authority Emails,
+       Qualifications, Teachers, Branding, Exemplar), unit ticks, Authority to Sit, and
+       Email Profiling Correspondence.
+     * Authorised Teacher: unlocks unit ticks (without re-prompting), Authority to Sit
+       letters, and Email Profiling Correspondence — while Settings and Database Imports
+       remain hidden.
+   - Built-in Full Admin master fallback remains active so you can never be locked out.
+   - Clear session indicator with Log out link appears in the bottom-left bar while logged in.
+
+4. Database Imports Safely Inside Settings
+   - Agreements Details, Student Unit Report, Updates List (Updates.csv), and drag-and-drop
+     workbook imports are all located strictly inside Full Admin Settings > Database Imports
+     and removed from the main page.
+
+5. Email Delivery
+   - Defaults to Generate email (opens editable Outlook drafts).
+   - Send automatically is opt-in per install inside Settings > Email Settings.
+
+Updates to V4.0.0 (19 December 2026)
+------------------------------------
+1. Cert III teachers load automatically from Electrotechnology Hub
+   - The Teacher dropdown, Settings > Teachers and the Authority to Sit signers now include the
+     active Cert III teachers kept by Electrotechnology Hub (read only). Teachers you add or edit in
+     Settings > Teachers are saved in Student Reporting's own list only; the Hub's teacher records
+     are never changed. The Source column shows Hub, Hub (edited in V4) or Added in V4.
+   - Add teacher now saves the full name and marks the teacher as Certificate III, so new teachers
+     appear in the Teacher dropdown.
+
+2. Select a student with the mouse in Search
+   - Clicking a result in the Search student list with the mouse now selects that student straight
+     away. Up/Down arrows, Enter and Esc work as before.
+
+3. Scroll bar, visible Submit button, and resizing
+   - The main window now has a vertical scroll bar and adjusts to the window size, so Notes and
+     Submit can always be reached, on smaller screens (such as 1024x768 at 150% scaling) and when
+     the window is resized or maximised.
+
+4. MSI installer (no administrator needed)
+   - VU-Student-Reporting-V4.msi installs VU Student Reporting V4 just for you in
+     %LOCALAPPDATA%\Programs\VU Student Reporting V4 and adds Start menu and desktop shortcuts.
+   - The portable VU-Student-Reporting-V4.exe is still included.
+
+More updates to V4.0.0 (19 December 2026, evening)
+-------------------------------------------------
+1. Clicking a student in Search
+   - The Search student list is now drawn inside the main window instead of as a separate
+     pop-up window, so a mouse click on a result always reaches the list and selects that student.
+     Up/Down arrows, Enter and Esc work as before.
+
+2. Connects to SQL Server without pressing Retry
+   - On start-up the app now connects the same way the Retry button does, and if the first
+     attempt fails (for example while the VU VPN is still connecting) it tries again
+     automatically, up to 4 attempts.
+
+3. Vertical scroll bar and the Submit button
+   - The main page now always sets its scrollable height from the lowest control on the page,
+     so the vertical scroll bar appears whenever the window is shorter than the page and Notes
+     and Submit can be reached. The mouse wheel scrolls the page up and down wherever the
+     pointer is over the page.
+
+4. Check Students Units: address box and Authorized Teacher
+   - The Insert Students Address box is now centred under its label, and the Authorized Teacher
+     label and dropdown sit side by side as one centred row, in line with the rows above and below.
+     They stay centred when the window is resized and at any display scaling.
+
+5. Student Unit Report: one scroll bar
+   - Student Unit Report no longer shows two vertical scroll bars side by side. While it is open,
+     only its own scroll bar is shown; closing it brings back the main page's scroll bar.
+
+6. VPN prompt when opening the app
+   - When the app opens, it now asks "Have you connected to the VPN?". Click Continue to open the
+     app, or Exit (or the X) to close it. If not connected, connect to the VU VPN first, then click
+     Continue.
+   - The prompt appears before the app connects to SQL Server. It is skipped if "Server requires VU
+     VPN when off-campus" is unticked in Settings > SQL Connection.
+
+7. Authorised Teachers for Authority to Sit
+   - "Master Admin" no longer appears in the Authorized Teacher list on Check Students Units.
+     Only teachers ticked Authorised Teacher in Settings > Teachers are listed. If the signed-in
+     person is one of them, they are pre-selected; otherwise the first one is selected (blank if
+     none are ticked).
+   - Settings > Teachers has a new Authorised Teacher checkbox for each teacher. Click it to tick
+     or untick; the change is saved straight away in Student Reporting's own teacher list. The
+     Add teacher and Edit dialogs also have the checkbox.
+   - The Source column is removed, and the count line now shows how many teachers are loaded and
+     how many are authorised for Authority to Sit.
+   - The Teacher dropdown on the main page still lists all Cert III teachers.
