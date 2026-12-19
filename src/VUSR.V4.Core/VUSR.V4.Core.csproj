@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>VUSR.SharePoint.Core</RootNamespace>
+    <AssemblyName>VUSR.V4.Core</AssemblyName>
+    <Product>VU Student Reporting</Product>
+    <Version>4.0.0</Version>
+    <InformationalVersion>4.0.0</InformationalVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <NoWarn>$(NoWarn);CA1416;NU1701;SYSLIB0014</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Defaults\EmailTemplates.csv" />
+    <EmbeddedResource Include="Defaults\UEE30820units.csv" />
+    <EmbeddedResource Include="Defaults\EmailSettings.csv" />
+    <EmbeddedResource Include="Assets\LEATemplate.pdf" />
+    <EmbeddedResource Include="Assets\VUStamp.png" />
+    <EmbeddedResource Include="Assets\VictoriaUniversity.png" />
+    <EmbeddedResource Include="Assets\ExemplarLogin.jar" />
+    <EmbeddedResource Include="Assets\ExemplarLoginDev.jar" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="ExcelDataReader" Version="3.9.0" />
+    <PackageReference Include="ExcelDataReader.DataSet" Version="3.9.0" />
+    <PackageReference Include="System.Text.Encoding.CodePages" Version="8.0.0" />
+    <PackageReference Include="PDFsharp" Version="6.2.4" />
+    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.14" />
+    <PackageReference Include="Microsoft.Win32.Registry" Version="5.0.0" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="5.2.2" />
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="8.0.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="VUSR.V4.App" />
+    <InternalsVisibleTo Include="VUSR.V4.Tests" />
+  </ItemGroup>
+</Project>
